@@ -18,7 +18,7 @@ import java.net.URI;
 @RequiredArgsConstructor
 @Slf4j
 
-public class KakaoAddressSerarchService {
+public class KakaoAddressSearchService {
     // postman 처럼 api요청에 필요한 값을 셋팅한 후 호출해 주는
     // 결과를 DTO에 담아주는 역할.
     private final RestTemplate restTemplate;

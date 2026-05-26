@@ -1,4 +1,4 @@
-package com.my.phamacy.Dto;
+package com.my.phamacy.dto;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 import lombok.Getter;
